@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Vibrant AI Gradient -->
+    <linearGradient id="aiGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F2FE" />
+      <stop offset="50%" stop-color="#4FACFE" />
+      <stop offset="100%" stop-color="#9B51E0" />
+    </linearGradient>
+
+    <!-- Subtle Glow Effect -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Left Hemisphere (Organic Lobes) -->
+  <path d="M 230 90 
+           C 200 90, 160 100, 140 130 
+           C 115 130, 90 160, 95 195 
+           C 70 215, 65 260, 85 295 
+           C 75 325, 95 365, 130 380 
+           C 150 410, 195 410, 230 405" fill="none" stroke="url(#aiGlow)" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Right Hemisphere (Organic Lobes) -->
+  <path d="M 270 90 
+           C 300 90, 340 100, 360 130 
+           C 385 130, 410 160, 405 195 
+           C 430 215, 435 260, 415 295 
+           C 425 325, 405 365, 370 380 
+           C 350 410, 305 410, 270 405" fill="none" stroke="url(#aiGlow)" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Brain Stem / Base Accent -->
+  <path d="M 230 405 C 240 425, 260 425, 270 405" fill="none" stroke="url(#aiGlow)" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Neural Synapse Circuit Lines -->
+  <g stroke="url(#aiGlow)" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <!-- Left Circuits -->
+    <path d="M 140 130 L 190 180" />
+    <path d="M 95 195 L 160 210" />
+    <path d="M 85 295 L 150 280" />
+    <path d="M 130 380 L 180 340" />
+
+    <!-- Right Circuits -->
+    <path d="M 360 130 L 310 180" />
+    <path d="M 405 195 L 340 210" />
+    <path d="M 415 295 L 350 280" />
+    <path d="M 370 380 L 320 340" />
+  </g>
+
+  <!-- Circuit Nodes (Connection Dots) -->
+  <g fill="url(#aiGlow)" filter="url(#glow)">
+    <circle cx="190" cy="180" r="5" />
+    <circle cx="160" cy="210" r="4.5" />
+    <circle cx="150" cy="280" r="5" />
+    <circle cx="180" cy="340" r="4.5" />
+    <circle cx="310" cy="180" r="5" />
+    <circle cx="340" cy="210" r="4.5" />
+    <circle cx="350" cy="280" r="5" />
+    <circle cx="320" cy="340" r="4.5" />
+  </g>
+
+  <!-- Central "AI" Typography -->
+  <text x="250" y="285" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="96" font-weight="900" letter-spacing="4" text-anchor="middle" fill="url(#aiGlow)" filter="url(#glow)">AI</text>
+</svg>

@@ -30,14 +30,14 @@ const navItemsEN = [
   { label: "Solutions", path: "./solutions" },
   { label: "How We Work", path: "/HowWeWork" },
   { label: "About", path: "/about" },
-  { label: "Insights", path: "/insights" },
+  { label: "Contact us", path: "/ContactUs" },
 ];
 const navItemsAR = [
   { label: "الرئيسية", path: "/" },
   { label: "الحلول", path: "./solutions" },
   { label: "كيف نعمل", path: "/HowWeWork" },
   { label: "حولنا", path: "/about" },
-  { label: "الرؤى", path: "/insights" },
+  { label: "تواصل معنا", path: "/ContactUs" },
 ];
 
 function NaviagtionBar() {

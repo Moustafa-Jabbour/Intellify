@@ -5,6 +5,7 @@ import AboutPage from "../features/about/pages/AboutPage";
 import HowWeWorkPage from "../features/howWeWork/pages/HowWeWorkPage";
 import InsightsPage from "../features/insights/pages/InsightsPage";
 import { Typography } from "@mui/material";
+import ContactUs from "../features/contact us/pages/ContactUs";
 function Router() {
   return (
     <Routes>
@@ -12,7 +13,7 @@ function Router() {
       <Route path="/solutions" element={<SolutionsPage />} />
       <Route path="aboutPage" element={<AboutPage />} />
       <Route path="/howWeWork" element={<HowWeWorkPage />} />
-      <Route path="/insights" element={<InsightsPage />} />
+      <Route path="/contactUs" element={<ContactUs />} />
       <Route path="/about" element={<AboutPage />} />
       <Route
         path="*"

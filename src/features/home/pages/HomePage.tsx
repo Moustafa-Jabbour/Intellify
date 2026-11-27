@@ -6,9 +6,11 @@ import TransparentButton from "../../shared/components/TransparentButton";
 import darkImg from "../../../assets/images/home-page-img-dark.png";
 import lightImg from "../../../assets/images/home-page-img-light.png";
 import KeyboardBackspaceIcon from "@mui/icons-material/KeyboardBackspace";
+import { useNavigate } from "react-router-dom";
 function HomePage() {
   const language = useSelector((state: RootState) => state.language.value);
   const theme = useSelector((state: RootState) => state.theme.value);
+  const navigate = useNavigate();
   return (
     <Box
       sx={{
@@ -91,11 +93,23 @@ function HomePage() {
               }}
             >
               {/* Contact us Button: */}
-              <TransparentButton size="medium">
+              <TransparentButton
+                size="medium"
+                onClick={() => {
+                  navigate("/solutions");
+                }}
+              >
                 {language === "EN" ? "Explore Solution" : "أكتشف الحل"}
               </TransparentButton>
               {/* Explore Solutions Button: */}
-              <Button variant="contained" color="primary" size="medium">
+              <Button
+                variant="contained"
+                color="primary"
+                size="medium"
+                onClick={() => {
+                  navigate("/contactUs");
+                }}
+              >
                 {language === "EN" ? " Contact us" : "تواصل معنا"}
                 {language === "EN" ? (
                   <ArrowForwardIcon

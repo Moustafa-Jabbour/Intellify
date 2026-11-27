@@ -56,21 +56,11 @@ function Footer() {
         {/* Contacts: */}
         <Grid size={{ xs: 12, md: 4 }}>
           <Box sx={innerBoxStyling}>
-            <IconButton
-              sx={{ mr: { xs: "0", md: "1rem" }, color: "text.secondary" }}
-            >
-              <LinkedInIcon />
-            </IconButton>
-            <IconButton
-              sx={{ mr: { xs: "0", md: "1rem" }, color: "text.secondary" }}
-            >
-              <GitHubIcon />
-            </IconButton>
-            <IconButton
-              sx={{ mr: { xs: "0", md: "1rem" }, color: "text.secondary" }}
-            >
-              <EmailIcon />
-            </IconButton>
+            <Typography variant="subtitle2" sx={{ color: "text.secondary" }}>
+              {language === "EN"
+                ? "© 2026 Intellify. All rights reserved."
+                : "© 2026 Intellify. جميع الحقوق محفوظة."}
+            </Typography>
           </Box>
         </Grid>
         {/* Middle: Small viewport*/}

@@ -17,7 +17,7 @@ import {
 import logoImg from "../../../assets/images/logo-mark.png";
 import MenuIcon from "@mui/icons-material/Menu";
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import type { RootState } from "../../../app/store";
 import CloseIcon from "@mui/icons-material/Close";
@@ -25,6 +25,7 @@ import BedtimeOutlinedIcon from "@mui/icons-material/BedtimeOutlined";
 import LightModeOutlinedIcon from "@mui/icons-material/LightModeOutlined";
 import { changeTheme } from "../../theme/themeSlice";
 import { changeLanguage } from "../../language/languageSlice";
+import { useNavigate } from "react-router-dom";
 const navItemsEN = [
   { label: "Home", path: "/" },
   { label: "Solutions", path: "./solutions" },
@@ -41,6 +42,8 @@ const navItemsAR = [
 ];
 
 function NaviagtionBar() {
+  const location = useLocation();
+  const navigate = useNavigate();
   const dispatch = useDispatch();
   const language = useSelector((state: RootState) => state.language.value);
   const theme = useSelector((state: RootState) => state.theme.value);
@@ -407,7 +410,15 @@ function NaviagtionBar() {
             </Box>
           </Box>
           {/* Start Button (Both viewPorts): */}
-          <Button variant="contained" size="small" color="primary">
+          <Button
+            variant="contained"
+            size="small"
+            color="primary"
+            onClick={() => {
+              navigate("/contactUs");
+            }}
+            sx={{ display: location.pathname === "/contactUs" ? "none" : "" }}
+          >
             {language === "EN" ? "Start project" : "ابدء مشروعك"}
           </Button>
         </Box>

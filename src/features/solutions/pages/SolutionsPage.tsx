@@ -158,7 +158,7 @@ function SolutionsPage() {
                 <Typography variant="h6">
                   {language === "EN"
                     ? "Product & Software Engineering"
-                    : "هندسة حلول الذكاء الاصطناعي"}
+                    : "هندسة المنتجات والبرمجيات"}
                 </Typography>
               </Box>
               {/* Description Text: */}

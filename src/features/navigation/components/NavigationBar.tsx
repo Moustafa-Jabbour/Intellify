@@ -238,7 +238,7 @@ function NaviagtionBar() {
             } as SlideProps,
           }}
           sx={{
-            display: { xs: "flex", md: "none" },
+            display: { xs: "flex", lg: "none" },
             "& .MuiDrawer-paper": {
               width: { xs: "72vw", sm: "320" },
               maxWidth: "360",

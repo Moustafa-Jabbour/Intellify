@@ -32,7 +32,7 @@ const listItemStyling = {
   display: "flex",
   alignItems: "flex-start",
   gap: 1,
-  textAlign: "start", // 👈 Right-aligned in Arabic, Left-aligned in English!
+  textAlign: "start", // Right-aligned in Arabic, Left-aligned in English!
   px: 0, // Removes default MUI side padding that squishes mobile text
   py: 0.5,
 };
@@ -91,7 +91,14 @@ function SolutionsPage() {
       </Box>
       {/* Medium to large viewPort: */}
       <Box>
-        <Grid container spacing={3}>
+        <Box
+          sx={{
+            display: "grid",
+            gridTemplateColumns: { xs: "1fr", md: "repeat(2, 1fr)" },
+            gap: "1rem",
+            gridAutoRows: "1fr",
+          }}
+        >
           {/* AI Solutions Engineering Card: */}
           <Grid size={{ xs: 12, md: 6 }}>
             <Paper elevation={8} sx={paperStyling}>
@@ -318,7 +325,7 @@ function SolutionsPage() {
               </List>
             </Paper>
           </Grid>
-        </Grid>
+        </Box>
       </Box>
     </Stack>
   );

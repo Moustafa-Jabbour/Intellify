@@ -2,9 +2,19 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="img/png" href="src/assets/images/logo-mark.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>react-app</title>
+    <title>Intellify</title>
+    <script>
+      (function () {
+        try {
+          var lang = localStorage.getItem("Intellify-language");
+          var isArabic = lang === "AR";
+          document.documentElement.dir = isArabic ? "rtl" : "ltr";
+          document.documentElement.lang = isArabic ? "ar" : "en";
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

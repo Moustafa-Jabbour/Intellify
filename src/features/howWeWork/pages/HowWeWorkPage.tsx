@@ -89,7 +89,7 @@ function HowWeWorkPage() {
             lg: "repeat(4,1fr)",
           },
           gap: "1.5rem",
-          gridAutoRows: "1fr",
+          gridAutoRows: { xs: "auto", md: "1fr" },
         }}
       >
         {/* 01: */}

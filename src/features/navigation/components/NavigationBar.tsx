@@ -12,6 +12,8 @@ import {
   Stack,
   Toolbar,
   Typography,
+  useMediaQuery,
+  useTheme,
   type SlideProps,
 } from "@mui/material";
 import logoImg from "../../../assets/images/logo-mark.png";
@@ -42,12 +44,19 @@ const navItemsAR = [
 ];
 
 function NaviagtionBar() {
+  // Inside NaviagtionBar:
+  const muiTheme = useTheme();
+  const isDesktop = useMediaQuery(muiTheme.breakpoints.up("lg"));
   const location = useLocation();
   const navigate = useNavigate();
   const dispatch = useDispatch();
   const language = useSelector((state: RootState) => state.language.value);
   const theme = useSelector((state: RootState) => state.theme.value);
   const [mobileOpen, setMobileOpen] = useState<boolean>(false);
+  // If resized up to desktop while open, close it cleanly:
+  if (isDesktop && mobileOpen) {
+    setMobileOpen(false);
+  }
   const drawer = (
     <Box>
       <Toolbar>

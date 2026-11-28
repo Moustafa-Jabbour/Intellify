@@ -1,12 +1,4 @@
-import {
-  Box,
-  Grid,
-  List,
-  ListItem,
-  Paper,
-  Stack,
-  Typography,
-} from "@mui/material";
+import { Box, List, ListItem, Paper, Stack, Typography } from "@mui/material";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../../app/store";
 import CloudIcon from "../../../assets/components/CloudIcon";
@@ -96,11 +88,11 @@ function SolutionsPage() {
             display: "grid",
             gridTemplateColumns: { xs: "1fr", md: "repeat(2, 1fr)" },
             gap: "1rem",
-            gridAutoRows: "1fr",
+            gridAutoRows: { xs: "auto", md: "1fr" },
           }}
         >
           {/* AI Solutions Engineering Card: */}
-          <Grid size={{ xs: 12, md: 6 }}>
+          <Box>
             <Paper elevation={8} sx={paperStyling}>
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
@@ -154,9 +146,9 @@ function SolutionsPage() {
                 </ListItem>
               </List>
             </Paper>
-          </Grid>
+          </Box>
           {/* Product & Software Engineering Card: */}
-          <Grid size={{ xs: 12, md: 6 }}>
+          <Box>
             <Paper elevation={8} sx={paperStyling}>
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
@@ -210,9 +202,9 @@ function SolutionsPage() {
                 </ListItem>
               </List>
             </Paper>
-          </Grid>
+          </Box>
           {/* Business Systems & Automation Card: */}
-          <Grid size={{ xs: 12, md: 6 }}>
+          <Box>
             <Paper elevation={8} sx={paperStyling}>
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
@@ -267,9 +259,9 @@ function SolutionsPage() {
                 </ListItem>
               </List>
             </Paper>
-          </Grid>
+          </Box>
           {/* Technical Consulting & Discovery Card: */}
-          <Grid size={{ xs: 12, md: 6 }}>
+          <Box>
             <Paper elevation={8} sx={paperStyling}>
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
@@ -324,7 +316,7 @@ function SolutionsPage() {
                 </ListItem>
               </List>
             </Paper>
-          </Grid>
+          </Box>
         </Box>
       </Box>
     </Stack>

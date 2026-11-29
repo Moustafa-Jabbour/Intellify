@@ -11,6 +11,7 @@ function ContactUs() {
   const paperStyling = {
     width: { xs: "100%", md: "70%" },
     maxWidth: "20rem",
+    opacity: 0,
     p: "1rem",
     textDecoration: "none",
     transition: "transform 0.15s ease-in",
@@ -24,6 +25,7 @@ function ContactUs() {
   };
   return (
     <Stack
+      key={language}
       sx={{
         flexGrow: "1",
         width: { xs: "100%", md: "90%" },
@@ -49,7 +51,14 @@ function ContactUs() {
             spacing="1rem"
           >
             {language === "EN" ? (
-              <Typography variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  opacity: 0,
+                  animation:
+                    "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+                }}
+              >
                 Lets
                 <Box component="span" sx={{ color: "secondary.light" }}>
                   {" "}
@@ -63,7 +72,14 @@ function ContactUs() {
                 .
               </Typography>
             ) : (
-              <Typography variant="h4">
+              <Typography
+                variant="h4"
+                sx={{
+                  opacity: 0,
+                  animation:
+                    "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+                }}
+              >
                 <Box component="span" sx={{ color: "secondary.light" }}>
                   لنبني
                 </Box>{" "}
@@ -75,7 +91,14 @@ function ContactUs() {
                 .
               </Typography>
             )}
-            <Typography variant="body1">
+            <Typography
+              variant="body1"
+              sx={{
+                opacity: 0,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards",
+              }}
+            >
               {language === "EN"
                 ? "You do not need to choose the technology or prepare a complete specification. Share the idea, challenge, and current context. We will review the request and suggest the right next step, usually within one business day."
                 : "لا تحتاج إلى اختيار التقنية أو تجهيز مواصفات كاملة. شاركنا الفكرة أو التحدي والسياق الحالي، وسنراجع الطلب ونقترح الخطوة التالية المناسبة. نرد عادة خلال يوم عمل."}
@@ -92,7 +115,11 @@ function ContactUs() {
               target="blank"
               rel="noopener noreferrer"
               elevation={8}
-              sx={paperStyling}
+              sx={{
+                ...paperStyling,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.33s forwards",
+              }}
             >
               <Stack
                 direction="row"
@@ -143,7 +170,11 @@ function ContactUs() {
               target="blank"
               rel="noopener noreferrer"
               elevation={8}
-              sx={paperStyling}
+              sx={{
+                ...paperStyling,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.41s forwards",
+              }}
             >
               <Stack
                 direction="row"
@@ -195,11 +226,15 @@ function ContactUs() {
               href="mailto:contact@intellify-solution.teach"
               elevation={8}
               sx={{
+                opacity: 0,
                 width: { xs: "100%", md: "70%" },
                 maxWidth: "20rem",
                 p: "1rem",
                 textDecoration: "none",
                 transition: "transform 0.15s ease-in",
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards",
+
                 "&:hover": {
                   transform: "scale(1.04)",
                   border: "solid 1px lightblue",

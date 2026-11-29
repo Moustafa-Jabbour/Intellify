@@ -8,7 +8,7 @@ import IdeaIcon from "../../../assets/components/IdeaIcon";
 import GroupIcon from "../../../assets/components/GroupIcon";
 import GrowthIcon from "../../../assets/components/GrowthIcon";
 import ShieldIcon from "../../../assets/components/ShieldIcon";
-const paperStyling = { p: "1rem" };
+const paperStyling = { p: "1rem", opacity: 0 };
 function AboutPage() {
   const language = useSelector((state: RootState) => state.language.value);
   const theme = useSelector((state: RootState) => state.theme.value);
@@ -24,6 +24,7 @@ function AboutPage() {
   };
   return (
     <Stack
+      key={language}
       sx={{
         flexGrow: "1",
         width: { xs: "100%", md: "90%" },
@@ -41,7 +42,14 @@ function AboutPage() {
       <Box sx={{ textAlign: "center" }}>
         <Stack spacing="1rem">
           {language === "EN" ? (
-            <Typography variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                opacity: 0,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+              }}
+            >
               Our journey to
               <Box component="span" sx={{ color: "secondary.light" }}>
                 {" "}
@@ -54,7 +62,14 @@ function AboutPage() {
               </Box>
             </Typography>
           ) : (
-            <Typography variant="h4">
+            <Typography
+              variant="h4"
+              sx={{
+                opacity: 0,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+              }}
+            >
               رحلتنا نحو
               <Box component="span" sx={{ color: "secondary.light" }}>
                 {" "}
@@ -67,7 +82,14 @@ function AboutPage() {
               </Box>
             </Typography>
           )}
-          <Typography variant="body1">
+          <Typography
+            variant="body1"
+            sx={{
+              opacity: 0,
+              animation:
+                "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards",
+            }}
+          >
             {language === "EN"
               ? "Building the future of technology, together."
               : "نشارككم بناء طموحاتكم التقنية"}
@@ -90,6 +112,8 @@ function AboutPage() {
           display: "block",
           filter: theme === "dark" ? "brightness(0.85) contrast(1.05)" : "none",
           alignSelf: "center",
+          opacity: 0,
+          animation: "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards",
         }}
       />
       {/* Stroy and Misson section: */}
@@ -103,7 +127,14 @@ function AboutPage() {
       >
         {/* Story Section: */}
 
-        <Paper elevation={8} sx={paperStyling}>
+        <Paper
+          elevation={8}
+          sx={{
+            ...paperStyling,
+            animation:
+              "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards",
+          }}
+        >
           <Stack sx={{ height: "100%" }}>
             <Box
               sx={{
@@ -149,7 +180,14 @@ function AboutPage() {
 
         {/* Mission section: */}
 
-        <Paper elevation={8} sx={paperStyling}>
+        <Paper
+          elevation={8}
+          sx={{
+            ...paperStyling,
+            animation:
+              "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards",
+          }}
+        >
           <Stack spacing="1rem">
             <Box
               sx={{

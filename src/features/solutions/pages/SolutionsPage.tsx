@@ -11,6 +11,7 @@ const paperStyling = {
   height: "100%",
   display: "flex",
   flexDirection: "column",
+  opacity: 0,
 };
 const headerBoxStyling = {
   display: "flex",
@@ -47,6 +48,7 @@ function SolutionsPage() {
   };
   return (
     <Stack
+      key={language}
       sx={{
         flexGrow: "1",
         width: { xs: "100%", md: "90%", height: "100%" },
@@ -59,7 +61,13 @@ function SolutionsPage() {
       spacing={"4rem"}
     >
       {/* Page Header: */}
-      <Box sx={{ textAlign: "center" }}>
+      <Box
+        sx={{
+          textAlign: "center",
+          opacity: 0,
+          animation: "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+        }}
+      >
         {language === "EN" ? (
           <Typography variant="h4">
             Four interconnected capabilities taking your project from decision
@@ -93,7 +101,14 @@ function SolutionsPage() {
         >
           {/* AI Solutions Engineering Card: */}
           <Box>
-            <Paper elevation={8} sx={paperStyling}>
+            <Paper
+              elevation={8}
+              sx={{
+                ...paperStyling,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards",
+              }}
+            >
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
                 <AIBrainIcon sx={{ fontSize: "2.5rem" }} />
@@ -149,7 +164,14 @@ function SolutionsPage() {
           </Box>
           {/* Product & Software Engineering Card: */}
           <Box>
-            <Paper elevation={8} sx={paperStyling}>
+            <Paper
+              elevation={8}
+              sx={{
+                ...paperStyling,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.33s forwards",
+              }}
+            >
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
                 <CloudIcon sx={{ fontSize: "2.5rem" }} />
@@ -205,7 +227,14 @@ function SolutionsPage() {
           </Box>
           {/* Business Systems & Automation Card: */}
           <Box>
-            <Paper elevation={8} sx={paperStyling}>
+            <Paper
+              elevation={8}
+              sx={{
+                ...paperStyling,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.41s forwards",
+              }}
+            >
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
                 <BusinessAutomationIcon sx={{ fontSize: "2.5rem" }} />
@@ -262,7 +291,14 @@ function SolutionsPage() {
           </Box>
           {/* Technical Consulting & Discovery Card: */}
           <Box>
-            <Paper elevation={8} sx={paperStyling}>
+            <Paper
+              elevation={8}
+              sx={{
+                ...paperStyling,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.49s forwards",
+              }}
+            >
               <Box sx={headerBoxStyling}>
                 {/* SVG: */}
                 <ConsultantIcon sx={{ fontSize: "2.5rem" }} />

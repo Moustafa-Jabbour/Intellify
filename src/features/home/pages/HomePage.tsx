@@ -13,12 +13,14 @@ function HomePage() {
   const navigate = useNavigate();
   return (
     <Box
+      key={language}
       sx={{
         flexGrow: "1",
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
-        width: { xs: "100%", md: "80%", height: "100%" },
+        height: "100%",
+        width: { xs: "100%", md: "80%" },
         maxWidth: "1200px", // Prevents the UI from stretching infinitely on large monitors
         mx: "auto", // Centers the box horizontally
         px: { xs: "0.5rem" },
@@ -44,9 +46,19 @@ function HomePage() {
         >
           <Stack
             spacing="1rem"
-            sx={{ justifyContent: "center", height: "100%" }}
+            sx={{
+              justifyContent: "center",
+              height: "100%",
+            }}
           >
-            <Box sx={{ color: "secondary.light" }}>
+            <Box
+              sx={{
+                color: "secondary.light",
+                opacity: 0,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+              }}
+            >
               <Typography variant="overline">
                 {language === "EN"
                   ? "AI & SOFTWARE ENGINEERING PARTNER"
@@ -54,7 +66,15 @@ function HomePage() {
               </Typography>
             </Box>
             <Box>
-              <Typography variant="h4" sx={{ fontWeight: "bold" }}>
+              <Typography
+                variant="h4"
+                sx={{
+                  fontWeight: "bold",
+                  opacity: 0,
+                  animation:
+                    "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards",
+                }}
+              >
                 {language === "EN" ? (
                   <>
                     We turn product ideas and
@@ -78,7 +98,14 @@ function HomePage() {
               </Typography>
             </Box>
             <Box>
-              <Typography variant="body1">
+              <Typography
+                variant="body1"
+                sx={{
+                  opacity: 0,
+                  animation:
+                    "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards",
+                }}
+              >
                 {language === "EN"
                   ? "We work with startups, growing teams, and research organizations from product discovery and architecture through development, and support_with practical expertise in AI systems development and software development "
                   : "نعمل مع الشركات الناشئة والفرق المتنامية والجهات البحثية من مرحلة تحديد النطاق وتصميم المعمارية إلى البناء والنشر والدعم، مع خبرة عملية في الذكاء الاصطناعي العربي وخيارات التشغيل السحابي والخاص والمحلي."}
@@ -90,6 +117,9 @@ function HomePage() {
                 display: "flex",
                 justifyContent: { xs: "center", md: "flex-start" },
                 columnGap: "0.5rem",
+                opacity: 0,
+                animation:
+                  "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards",
               }}
             >
               {/* Contact us Button: */}
@@ -133,6 +163,9 @@ function HomePage() {
               justifyContent: "center",
               alignItems: "center",
               height: "100%",
+              opacity: 0,
+              animation:
+                "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards",
             }}
           >
             <img

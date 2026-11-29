@@ -5,6 +5,7 @@ import logoImg from "../../../assets/images/logo-mark.png";
 const paperStyling = {
   p: "1rem",
   height: "100%",
+  opacity: 0,
 };
 //Used to Style the Typography inside the card header section:
 const cardHeaderStyling = {
@@ -27,6 +28,7 @@ function HowWeWorkPage() {
   };
   return (
     <Stack
+      key={language}
       sx={{
         flexGrow: "1",
         width: { xs: "100%", md: "90%" },
@@ -41,7 +43,13 @@ function HowWeWorkPage() {
       spacing={"4rem"}
     >
       {/* Page Header: */}
-      <Box sx={{ textAlign: "center" }}>
+      <Box
+        sx={{
+          textAlign: "center",
+          opacity: 0,
+          animation: "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+        }}
+      >
         <Stack spacing={"1rem"}>
           {language === "EN" ? (
             <Typography variant="h4">
@@ -93,7 +101,14 @@ function HowWeWorkPage() {
         }}
       >
         {/* 01: */}
-        <Paper elevation={8} sx={paperStyling}>
+        <Paper
+          elevation={8}
+          sx={{
+            ...paperStyling,
+            animation:
+              "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards",
+          }}
+        >
           <Stack spacing={"1rem"} sx={{ height: "100%" }}>
             {/* Card header: */}
             <Box>
@@ -123,7 +138,14 @@ function HowWeWorkPage() {
           </Stack>
         </Paper>
         {/* 02: */}
-        <Paper elevation={8} sx={paperStyling}>
+        <Paper
+          elevation={8}
+          sx={{
+            ...paperStyling,
+            animation:
+              "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.28s forwards",
+          }}
+        >
           <Stack spacing={"1rem"} sx={{ height: "100%" }}>
             {/* Card header: */}
             <Box>
@@ -152,7 +174,14 @@ function HowWeWorkPage() {
           </Stack>
         </Paper>
         {/* 03: */}
-        <Paper elevation={8} sx={paperStyling}>
+        <Paper
+          elevation={8}
+          sx={{
+            ...paperStyling,
+            animation:
+              "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards",
+          }}
+        >
           <Stack spacing={"1rem"} sx={{ height: "100%" }}>
             {/* Card header: */}
             <Box>
@@ -182,7 +211,14 @@ function HowWeWorkPage() {
           </Stack>
         </Paper>
         {/* 04: */}
-        <Paper elevation={8} sx={paperStyling}>
+        <Paper
+          elevation={8}
+          sx={{
+            ...paperStyling,
+            animation:
+              "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.44s forwards",
+          }}
+        >
           <Stack spacing={"1rem"} sx={{ height: "100%" }}>
             {/* Card header: */}
             <Box>
@@ -213,7 +249,13 @@ function HowWeWorkPage() {
         </Paper>
       </Box>
       {/* Page seconde header: */}
-      <Box sx={{ textAlign: "center" }}>
+      <Box
+        sx={{
+          textAlign: "center",
+          opacity: 0,
+          animation: "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.1s forwards",
+        }}
+      >
         <Stack spacing={"1rem"}>
           {language === "EN" ? (
             <Typography variant="h4">
@@ -248,6 +290,8 @@ function HowWeWorkPage() {
           width: { xs: "100%", md: "80%" },
           maxWidth: "42.1875rem",
           alignSelf: "center",
+          opacity: 0,
+          animation: "fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.32s forwards",
         }}
       >
         <Stack spacing={"0.5rem"}>

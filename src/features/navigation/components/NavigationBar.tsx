@@ -113,6 +113,7 @@ function NaviagtionBar() {
             : navItemsAR.map((navItem) => (
                 <ListItem key={navItem.label}>
                   <ListItemButton
+                    onClick={() => setMobileOpen(false)}
                     component={NavLink}
                     to={navItem.path}
                     end={navItem.path === "/"}

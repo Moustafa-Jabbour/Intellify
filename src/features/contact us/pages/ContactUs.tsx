@@ -67,7 +67,7 @@ function ContactUs() {
                 <Box component="span" sx={{ color: "secondary.light" }}>
                   لنبني
                 </Box>{" "}
-                شيئاً رائعاً
+                منتجاً رائعاً
                 <Box component="span" sx={{ color: "secondary.light" }}>
                   {" "}
                   معاً

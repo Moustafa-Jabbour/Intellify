@@ -3,7 +3,6 @@ import HomePage from "../features/home/pages/HomePage";
 import SolutionsPage from "../features/solutions/pages/SolutionsPage";
 import AboutPage from "../features/about/pages/AboutPage";
 import HowWeWorkPage from "../features/howWeWork/pages/HowWeWorkPage";
-import InsightsPage from "../features/insights/pages/InsightsPage";
 import { Typography } from "@mui/material";
 import ContactUs from "../features/contact us/pages/ContactUs";
 function Router() {

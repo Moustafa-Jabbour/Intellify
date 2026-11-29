@@ -33,14 +33,14 @@ const navItemsEN = [
   { label: "Solutions", path: "./solutions" },
   { label: "How We Work", path: "/HowWeWork" },
   { label: "About", path: "/about" },
-  { label: "Contact us", path: "/ContactUs" },
+  { label: "Contact us", path: "/contactUs" },
 ];
 const navItemsAR = [
   { label: "الرئيسية", path: "/" },
   { label: "الحلول", path: "./solutions" },
   { label: "كيف نعمل", path: "/HowWeWork" },
   { label: "حولنا", path: "/about" },
-  { label: "تواصل معنا", path: "/ContactUs" },
+  { label: "تواصل معنا", path: "/contactUs" },
 ];
 
 function NaviagtionBar() {
@@ -65,6 +65,7 @@ function NaviagtionBar() {
             ? navItemsEN.map((navItem) => (
                 <ListItem key={navItem.label}>
                   <ListItemButton
+                    onClick={() => setMobileOpen(false)}
                     component={NavLink}
                     to={navItem.path}
                     end={navItem.path === "/"}
@@ -316,6 +317,7 @@ function NaviagtionBar() {
                       size="small"
                       onClick={() => {
                         dispatch(changeTheme());
+                        setMobileOpen(false);
                       }}
                     >
                       {theme === "dark" ? (
@@ -348,6 +350,7 @@ function NaviagtionBar() {
                       size="small"
                       onClick={() => {
                         dispatch(changeLanguage());
+                        setMobileOpen(false);
                       }}
                     >
                       <Typography variant="overline">

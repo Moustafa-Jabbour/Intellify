@@ -249,7 +249,7 @@ function NaviagtionBar() {
           sx={{
             display: { xs: "flex", lg: "none" },
             "& .MuiDrawer-paper": {
-              width: { xs: "72vw", sm: "320" },
+              width: { xs: "72vw", sm: "25rem" },
               maxWidth: "360",
               boxSizing: "border-box",
             },
@@ -393,6 +393,10 @@ function NaviagtionBar() {
                 onClick={() => {
                   dispatch(changeTheme());
                 }}
+                sx={{
+                  width: "1.8rem",
+                  height: "1.8rem",
+                }}
               >
                 {theme === "dark" ? (
                   <LightModeOutlinedIcon fontSize="small" />
@@ -410,6 +414,10 @@ function NaviagtionBar() {
                 size="small"
                 onClick={() => {
                   dispatch(changeLanguage());
+                }}
+                sx={{
+                  width: "1.8rem",
+                  height: "1.8rem",
                 }}
               >
                 <Typography variant="overline">

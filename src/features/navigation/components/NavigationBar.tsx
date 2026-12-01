@@ -16,7 +16,7 @@ import {
   useTheme,
   type SlideProps,
 } from "@mui/material";
-import logoImg from "../../../assets/images/logo-mark.png";
+import logoImg from "../../../assets/images/logo-mark.webp";
 import MenuIcon from "@mui/icons-material/Menu";
 import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";

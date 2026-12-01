@@ -1,5 +1,4 @@
 import { SvgIcon, type SvgIconProps } from "@mui/material";
-import type { SVGProps } from "react";
 function CloudIcon({ sx, ...restProps }: SvgIconProps) {
   return (
     <SvgIcon

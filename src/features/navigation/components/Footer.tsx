@@ -1,10 +1,7 @@
-import { Box, Grid, IconButton, Typography } from "@mui/material";
-import logoImg from "../../../assets/images/logo-mark.png";
+import { Box, Grid, Typography } from "@mui/material";
+import logoImg from "../../../assets/images/logo-mark.webp";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../../app/store";
-import LinkedInIcon from "@mui/icons-material/LinkedIn";
-import GitHubIcon from "@mui/icons-material/GitHub";
-import EmailIcon from "@mui/icons-material/Email";
 const innerBoxStyling = {
   display: "flex",
   flexDirection: "row",

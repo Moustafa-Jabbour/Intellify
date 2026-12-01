@@ -1,7 +1,7 @@
-import { Box, Grid, Paper, Stack, Typography } from "@mui/material";
+import { Box, Paper, Stack, Typography } from "@mui/material";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../../app/store";
-import devTeamImg from "../../../assets/images/dev-team.jpg";
+import devTeamImg from "../../../assets/images/dev-team.webp";
 import StoryIcon from "../../../assets/components/StoryIcon";
 import MissionIcon from "../../../assets/components/MissionIcon";
 import IdeaIcon from "../../../assets/components/IdeaIcon";

@@ -1,7 +1,7 @@
 import { Box, Paper, Stack, Typography } from "@mui/material";
 import { useSelector } from "react-redux";
 import type { RootState } from "../../../app/store";
-import logoImg from "../../../assets/images/logo-mark.png";
+import logoImg from "../../../assets/images/logo-mark.webp";
 const paperStyling = {
   p: "1rem",
   height: "100%",

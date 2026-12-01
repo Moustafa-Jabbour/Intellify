@@ -223,7 +223,7 @@ function ContactUs() {
               component="a"
               rel="noopener noreferrer"
               target="blank"
-              href="mailto:contact@intellify-solution.teach"
+              href="mailto:admin.intellify@gmail.com"
               elevation={8}
               sx={{
                 opacity: 0,
@@ -269,7 +269,7 @@ function ContactUs() {
                       textOverflow: "ellipsis",
                     }}
                   >
-                    contact@intellify-solution.teach
+                    admin.intellify@gmail.com
                   </Typography>
                 </Stack>
                 {language === "EN" ? (

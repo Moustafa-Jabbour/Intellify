@@ -3,8 +3,8 @@ import { useSelector } from "react-redux";
 import type { RootState } from "../../../app/store";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import TransparentButton from "../../shared/components/TransparentButton";
-import darkImg from "../../../assets/images/home-page-img-dark.png";
-import lightImg from "../../../assets/images/home-page-img-light.png";
+import darkImg from "../../../assets/images/home-page-img-dark.webp";
+import lightImg from "../../../assets/images/home-page-img-light.webp";
 import KeyboardBackspaceIcon from "@mui/icons-material/KeyboardBackspace";
 import { useNavigate } from "react-router-dom";
 function HomePage() {

@@ -1,6 +1,6 @@
 import { createTheme } from "@mui/material";
 import baseTheme from "./baseTheme";
-import lightBackground from "../../assets/images/White-background.png";
+import lightBackground from "../../assets/images/White-background.webp";
 const lightTheme = createTheme(baseTheme, {
   palette: {
     mode: "light",

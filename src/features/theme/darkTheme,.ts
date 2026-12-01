@@ -1,6 +1,6 @@
 import { createTheme } from "@mui/material";
 import baseTheme from "./baseTheme";
-import darkBackground from "../../assets/images/dark-bakground.png";
+import darkBackground from "../../assets/images/dark-bakground.webp";
 
 const darkTheme = createTheme(baseTheme, {
   palette: {
